@@ -1,5 +1,5 @@
 import React from 'react'
-import Card from './components/Cards.jsx'
+import Card from './Components/Card.jsx'
 import vitelogo from './assets/react.svg'
 import hakla from './assets/download.jpg'
 import shakti from './assets/shakti.jpg'

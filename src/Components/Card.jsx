@@ -1,6 +1,6 @@
 import React from 'react'
 import { useState } from 'react'
-import './Cards.css'
+import './Card.css'
 
 const Card = (props) => {
 
