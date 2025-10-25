@@ -1,21 +1,21 @@
-import React from 'react'
-import Card from './Components/Card.jsx'
-import vitelogo from './assets/react.svg'
-import hakla from './assets/download.jpg'
-import shakti from './assets/shakti.jpg'
+import { createContext } from 'react';
+import ChildA from './Components/ChildA';
 import './index.css'
+import ChildB from './Components/ChildB';
+
+const userContext= createContext()
 
 function App() {
 
   return (
     <>
-    <div className="cards">
-      <Card name = 'taher ali' imageSrc = {vitelogo}/>
-      <Card name='shaktiman' imageSrc = {shakti}/>
-      <Card name='hakla sharuk' imageSrc = {hakla}/>
-    </div>
+       <userContext.Provider value={"fuck off"}>
+          <ChildA/>
+          <ChildB />
+       </userContext.Provider>
     </>
   )
 }
 
 export default App;
+export {userContext};
